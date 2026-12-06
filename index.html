@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  
+  <title>Le Parcours de l&#x27;âge : bien vieillir chez soi, repères pratiques</title><meta name="description" content="Guide indépendant d&#x27;information pour bien vieillir chez soi : aides à domicile, alimentation, chutes, aidants, retour d&#x27;hospitalisation, logement."><link rel="canonical" href="https://www.paerpa-centre.fr/"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f5f8b'/%3E%3Cpath d='M6 22c6-5 14-5 20 0' stroke='%237cb342' stroke-width='3' fill='none'/%3E%3Ccircle cx='23' cy='9' r='4' fill='%23ffc94a'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Literata:opsz,wght@7..72,600;7..72,700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --bleu: #1f5f8b;
+      --bleu-fonce: #143f5d;
+      --texte: #173348;
+      --vert: #7cb342;
+      --vert-fonce: #416d20;
+      --jaune: #ffc94a;
+      --bleu-clair: #eaf5fa;
+      --vert-clair: #eff8e8;
+      --trait: #b7d1dc;
+      --blanc: #fff;
+      --largeur: 1160px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--blanc);
+      color: var(--texte);
+      font-family: "Atkinson Hyperlegible", Arial, sans-serif;
+      font-size: 20px;
+      line-height: 1.55;
+    }
+
+    a {
+      color: var(--bleu-fonce);
+      text-underline-offset: 0.18em;
+      text-decoration-thickness: 2px;
+    }
+
+    a:hover {
+      color: #0b567c;
+    }
+
+    a:focus-visible {
+      outline: 4px solid #185a8b;
+      outline-offset: 5px;
+      border-radius: 2px;
+    }
+
+    .acces-direct {
+      position: absolute;
+      z-index: 10;
+      top: 12px;
+      left: 12px;
+      padding: 10px 16px;
+      background: var(--blanc);
+      border: 2px solid var(--bleu-fonce);
+      transform: translateY(-160%);
+    }
+
+    .acces-direct:focus {
+      transform: translateY(0);
+    }
+
+    .conteneur {
+      width: min(var(--largeur), calc(100% - 48px));
+      margin-inline: auto;
+    }
+
+    .entete {
+      border-bottom: 1px solid var(--trait);
+    }
+
+    .entete-interieur {
+      min-height: 92px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding-block: 18px;
+    }
+
+    .identite {
+      display: inline-flex;
+      align-items: center;
+      gap: 13px;
+      color: var(--bleu-fonce);
+      text-decoration: none;
+    }
+
+    .identite svg {
+      width: 48px;
+      height: 48px;
+      flex: 0 0 auto;
+    }
+
+    .identite-texte {
+      font-family: "Literata", Georgia, serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .navigation a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 48px;
+      font-weight: 700;
+    }
+
+    .introduction {
+      position: relative;
+      overflow: hidden;
+      padding-block: clamp(56px, 8vw, 104px) 48px;
+    }
+
+    .introduction-interieur {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.8fr);
+      align-items: center;
+      gap: clamp(40px, 7vw, 100px);
+    }
+
+    .sur-titre {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 18px;
+      color: var(--vert-fonce);
+      font-size: 0.95rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .sur-titre::before {
+      width: 28px;
+      height: 5px;
+      background: var(--vert);
+      border-radius: 5px;
+      content: "";
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: "Literata", Georgia, serif;
+      color: var(--bleu-fonce);
+      line-height: 1.2;
+    }
+
+    h1 {
+      max-width: 760px;
+      margin: 0;
+      font-size: clamp(2.35rem, 4.7vw, 4rem);
+      letter-spacing: -0.035em;
+    }
+
+    .introduction p:not(.sur-titre) {
+      max-width: 670px;
+      margin: 24px 0 0;
+      font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+      line-height: 1.55;
+    }
+
+    .bouton {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      min-height: 56px;
+      margin-top: 30px;
+      padding: 12px 20px;
+      border: 2px solid var(--bleu-fonce);
+      border-radius: 6px;
+      background: var(--bleu-fonce);
+      color: var(--blanc);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .bouton:hover {
+      background: var(--bleu);
+      color: var(--blanc);
+    }
+
+    .illustration-intro {
+      width: 100%;
+      max-width: 420px;
+      justify-self: center;
+    }
+
+    .parcours {
+      padding-block: 35px 100px;
+    }
+
+    .parcours-entete {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(250px, 0.75fr);
+      align-items: end;
+      gap: 24px 48px;
+      padding-bottom: 32px;
+      border-bottom: 2px solid var(--bleu-fonce);
+    }
+
+    .parcours-entete h2 {
+      margin: 0;
+      font-size: clamp(2rem, 3.5vw, 3rem);
+      letter-spacing: -0.025em;
+    }
+
+    .parcours-entete p {
+      max-width: 430px;
+      margin: 0;
+    }
+
+    .etapes {
+      position: relative;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      counter-reset: etape;
+    }
+
+    .etapes::before {
+      position: absolute;
+      top: 0;
+      bottom: 60px;
+      left: 36px;
+      width: 3px;
+      background: repeating-linear-gradient(
+        to bottom,
+        var(--vert) 0 14px,
+        transparent 14px 23px
+      );
+      content: "";
+    }
+
+    .etape {
+      position: relative;
+      display: grid;
+      grid-template-columns: 76px minmax(0, 1fr);
+      gap: 28px;
+      padding-block: 42px;
+      border-bottom: 1px solid var(--trait);
+      counter-increment: etape;
+    }
+
+    .etape::before {
+      z-index: 1;
+      display: grid;
+      place-items: center;
+      width: 72px;
+      height: 72px;
+      border: 3px solid var(--blanc);
+      border-radius: 50%;
+      background: var(--bleu-fonce);
+      color: var(--blanc);
+      font-family: "Literata", Georgia, serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      content: counter(etape, decimal-leading-zero);
+    }
+
+    .etape-contenu {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(230px, 34%);
+      align-items: center;
+      gap: clamp(28px, 5vw, 68px);
+    }
+
+    .etape:nth-child(even) .etape-contenu {
+      grid-template-columns: minmax(230px, 34%) minmax(0, 1fr);
+    }
+
+    .etape:nth-child(even) .etape-image {
+      order: -1;
+    }
+
+    .etape-texte {
+      max-width: 610px;
+    }
+
+    .etape-mot {
+      margin: 0 0 9px;
+      color: var(--vert-fonce);
+      font-size: 0.9rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .etape h3 {
+      margin: 0;
+      font-size: clamp(1.55rem, 2.4vw, 2.1rem);
+      letter-spacing: -0.02em;
+    }
+
+    .etape h3 a {
+      color: inherit;
+      text-decoration-color: var(--vert);
+      text-decoration-thickness: 3px;
+    }
+
+    .etape h3 a:hover {
+      color: var(--bleu);
+      text-decoration-color: var(--bleu);
+    }
+
+    .etape-description {
+      margin: 14px 0 0;
+    }
+
+    .lire {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 44px;
+      margin-top: 15px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .lire span {
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 0.18em;
+    }
+
+    .lire svg {
+      transition: transform 160ms ease;
+    }
+
+    .lire:hover svg {
+      transform: translateX(4px);
+    }
+
+    .etape-image {
+      position: relative;
+      margin: 0;
+    }
+
+    .etape-image::before {
+      position: absolute;
+      z-index: -1;
+      inset: 12px -12px -12px 12px;
+      border-radius: 4px;
+      background: var(--vert-clair);
+      content: "";
+    }
+
+    .etape:nth-child(3n + 2) .etape-image::before {
+      background: #fff2c9;
+    }
+
+    .etape:nth-child(3n) .etape-image::before {
+      background: var(--bleu-clair);
+    }
+
+    .etape-image img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+      border-radius: 4px;
+      background: var(--bleu-clair);
+    }
+
+    .fin-parcours {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin: 35px 0 0 12px;
+      color: var(--vert-fonce);
+      font-weight: 700;
+    }
+
+    .fin-parcours svg {
+      flex: 0 0 auto;
+    }
+
+    .pied {
+      border-top: 1px solid var(--trait);
+      padding-block: 32px 38px;
+    }
+
+    .pied-interieur {
+      display: flex;
+      justify-content: space-between;
+      align-items: start;
+      gap: 24px 48px;
+    }
+
+    .pied-nom {
+      margin: 0;
+      color: var(--bleu-fonce);
+      font-family: "Literata", Georgia, serif;
+      font-weight: 700;
+    }
+
+    .pied-texte {
+      max-width: 600px;
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 720px) {
+      .conteneur {
+        width: min(100% - 36px, var(--largeur));
+      }
+
+      .entete-interieur {
+        min-height: 78px;
+        gap: 12px;
+      }
+
+      .identite svg {
+        width: 40px;
+        height: 40px;
+      }
+
+      .identite-texte {
+        font-size: 1rem;
+      }
+
+      .navigation {
+        font-size: 0.9rem;
+      }
+
+      .introduction {
+        padding-block: 50px 35px;
+      }
+
+      .introduction-interieur {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .illustration-intro {
+        max-width: 300px;
+      }
+
+      .parcours {
+        padding-block: 25px 70px;
+      }
+
+      .parcours-entete {
+        grid-template-columns: 1fr;
+        gap: 15px;
+      }
+
+      .etapes::before {
+        left: 25px;
+      }
+
+      .etape {
+        grid-template-columns: 52px minmax(0, 1fr);
+        gap: 16px;
+        padding-block: 34px 42px;
+      }
+
+      .etape::before {
+        width: 52px;
+        height: 52px;
+        font-size: 1rem;
+      }
+
+      .etape-contenu,
+      .etape:nth-child(even) .etape-contenu {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+      }
+
+      .etape:nth-child(even) .etape-image {
+        order: 0;
+      }
+
+      .etape-image {
+        width: calc(100% - 12px);
+      }
+
+      .fin-parcours {
+        margin-left: 1px;
+      }
+
+      .pied-interieur {
+        flex-direction: column;
+        gap: 12px;
+      }
+    }
+
+    @media (max-width: 360px) {
+      .entete-interieur {
+        flex-wrap: wrap;
+      }
+
+      .navigation a {
+        min-height: 36px;
+      }
+
+      h1 {
+        font-size: 2.1rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .lire svg {
+        transition: none;
+      }
+    }
+  </style>
+<style>.art{padding:2.4rem 0 3rem}.art-w{width:min(100% - 2.5rem,720px);margin-inline:auto}.art-fil{font-size:.9rem;opacity:.8;margin:0 0 .8rem}.art-fil a{color:var(--bleu)}.art h1{font-family:"Literata",Georgia,serif;font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.1;margin:0 0 .8rem;color:var(--bleu-fonce);text-wrap:balance}.art-chapo{font-size:1.15rem;margin:0 0 1.6rem;color:var(--texte)}.art-img{width:min(100% - 2.5rem,1000px);margin:0 auto 2rem}.art-img img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:16px;display:block}.art-prose{font-size:20px;line-height:1.7;color:var(--texte)}.art-prose h2{font-family:"Literata",Georgia,serif;color:var(--bleu-fonce);font-size:1.55rem;line-height:1.2;margin:2.2rem 0 .7rem}.art-prose h3{font-family:"Literata",Georgia,serif;color:var(--bleu-fonce);font-size:1.2rem;margin:1.6rem 0 .5rem}.art-prose a{color:var(--bleu);text-underline-offset:3px}.art-prose li{margin-bottom:.4em}.art-prose li::marker{color:var(--bleu)}.art-prose table{border-collapse:collapse;width:100%;margin:1rem 0}.art-prose td,.art-prose th{border:1px solid var(--trait);padding:.4rem .6rem;text-align:left}.art-lire{margin-top:2.6rem;padding:1.4rem 1.6rem;background:var(--vert-clair);border-radius:14px}.art-lire h2{font-family:"Literata",Georgia,serif;color:var(--bleu-fonce);font-size:1.25rem;margin:0 0 .6rem}.art-lire ul{margin:0;padding-left:1.2em}.art-lire a{color:var(--bleu)}.apropos{padding:2.5rem 0}</style></head>
+<body>
+  <a class="acces-direct" href="#parcours">Aller aux articles</a>
+
+  <header class="entete">
+    <div class="conteneur entete-interieur">
+      <a class="identite" href="/" aria-label="Le Parcours de l’âge, accueil">
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="22" fill="#eaf5fa"/>
+          <path d="M5 31c6-1 9-5 14-5s8 4 13 4c4 0 7-2 11-5" stroke="#1f5f8b" stroke-width="3" stroke-linecap="round"/>
+          <path d="M8 37c5-1 8-4 13-4s8 3 12 3c3 0 6-1 8-3" stroke="#7cb342" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="31" cy="15" r="5" fill="#ffc94a"/>
+          <path d="M12 23c2-5 5-8 9-10" stroke="#416d20" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+        <span class="identite-texte">Le Parcours de l’âge</span>
+      </a>
+      <nav class="navigation" aria-label="Navigation principale">
+        <a href="#parcours">Les articles</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="introduction" aria-labelledby="titre-principal">
+      <div class="conteneur introduction-interieur">
+        <div>
+          <p class="sur-titre">Un guide pratique et indépendant</p>
+          <h1 id="titre-principal">Bien vieillir chez soi : repères pratiques pour les seniors et leurs proches</h1>
+          <p>Au fil des situations du quotidien, des questions se posent sur le logement, les habitudes et l’accompagnement d’un proche. Ce guide rassemble des pistes pour y voir plus clair, notamment en Centre-Val de Loire, de Tours à Orléans, Blois, Bourges, Chartres et Châteauroux.</p>
+          <a class="bouton" href="#parcours">
+            Découvrir les articles
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M10 3v13m-5-5 5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <svg class="illustration-intro" viewBox="0 0 420 340" fill="none" aria-hidden="true">
+          <circle cx="210" cy="163" r="150" fill="#eaf5fa"/>
+          <circle cx="314" cy="75" r="24" fill="#ffc94a"/>
+          <path d="M63 230c39-22 75-24 110-6 34 17 70 17 103-1 27-15 54-18 83-7" stroke="#7cb342" stroke-width="5" stroke-linecap="round"/>
+          <path d="M38 261c45-21 88-20 130 1 36 18 70 18 108 0 34-17 68-18 106-3" stroke="#1f5f8b" stroke-width="8" stroke-linecap="round"/>
+          <path d="M58 286c44-16 78-14 112 1 38 17 77 17 115 0 31-14 58-16 83-8" stroke="#7cb342" stroke-width="4" stroke-linecap="round"/>
+          <path d="M128 182v-54l65-51 65 51v54" fill="#fff" stroke="#143f5d" stroke-width="5" stroke-linejoin="round"/>
+          <path d="m115 133 78-61 78 61" stroke="#143f5d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M177 182v-43h32v43" fill="#d9edf5" stroke="#143f5d" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M136 183h114" stroke="#143f5d" stroke-width="5" stroke-linecap="round"/>
+          <path d="M97 215v-31m0 12c-12 0-19-7-19-17 11 0 19 6 19 17Zm0-6c0-11 7-18 17-19 0 11-6 18-17 19Z" stroke="#416d20" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M306 207v-40m0 15c-13 0-21-8-21-20 12 0 21 7 21 20Zm0-7c0-12 8-21 20-22 0 12-7 21-20 22Z" stroke="#416d20" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M224 197c-11 13-20 23-25 34" stroke="#ffc94a" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="parcours" id="parcours" aria-labelledby="titre-parcours">
+      <div class="conteneur">
+        <div class="parcours-entete">
+          <div>
+            <p class="sur-titre">À chaque étape, des repères</p>
+            <h2 id="titre-parcours">Un chemin à parcourir à son rythme</h2>
+          </div>
+          <p>Choisissez le sujet qui correspond à vos questions du moment.</p>
+        </div>
+
+        <ol class="etapes">
+          <li class="etape">
+            <article class="etape-contenu">
+              <div class="etape-texte">
+                <p class="etape-mot">Au quotidien</p>
+                <h3><a href="/rester-autonome-a-domicile/">Rester autonome à domicile : les aides à connaître</a></h3>
+                <p class="etape-description">Un aperçu des aides et des solutions à explorer pour organiser le quotidien à domicile.</p>
+                <a class="lire" href="/rester-autonome-a-domicile/" aria-label="Lire l’article : Rester autonome à domicile : les aides à connaître">
+                  <span>Lire l’article</span>
+                  <svg width="22" height="18" viewBox="0 0 22 18" fill="none" aria-hidden="true"><path d="M1 9h19m-7-7 7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+              <figure class="etape-image">
+                <img src="/img/rester-autonome-a-domicile.jpg" alt="" width="600" height="400" loading="lazy">
+              </figure>
+            </article>
+          </li>
+
+          <li class="etape">
+            <article class="etape-contenu">
+              <div class="etape-texte">
+                <p class="etape-mot">À table</p>
+                <h3><a href="/bien-manger-apres-70-ans/">Bien manger après 70 ans</a></h3>
+                <p class="etape-description">Des repères pour réfléchir à ses repas et à ses habitudes alimentaires après 70 ans.</p>
+                <a class="lire" href="/bien-manger-apres-70-ans/" aria-label="Lire l’article : Bien manger après 70 ans">
+                  <span>Lire l’article</span>
+                  <svg width="22" height="18" viewBox="0 0 22 18" fill="none" aria-hidden="true"><path d="M1 9h19m-7-7 7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+              <figure class="etape-image">
+                <img src="/img/bien-manger-apres-70-ans.jpg" alt="" width="600" height="400" loading="lazy">
+              </figure>
+            </article>
+          </li>
+
+          <li class="etape">
+            <article class="etape-contenu">
+              <div class="etape-texte">
+                <p class="etape-mot">Dans la maison</p>
+                <h3><a href="/prevenir-les-chutes/">Prévenir les chutes à la maison</a></h3>
+                <p class="etape-description">Un tour des points à observer dans les pièces et les passages de la maison.</p>
+                <a class="lire" href="/prevenir-les-chutes/" aria-label="Lire l’article : Prévenir les chutes à la maison">
+                  <span>Lire l’article</span>
+                  <svg width="22" height="18" viewBox="0 0 22 18" fill="none" aria-hidden="true"><path d="M1 9h19m-7-7 7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+              <figure class="etape-image">
+                <img src="/img/prevenir-les-chutes.jpg" alt="" width="600" height="400" loading="lazy">
+              </figure>
+            </article>
+          </li>
+
+          <li class="etape">
+            <article class="etape-contenu">
+              <div class="etape-texte">
+                <p class="etape-mot">Aux côtés d’un proche</p>
+                <h3><a href="/aider-un-parent-age/">Aider un parent âgé sans s’épuiser</a></h3>
+                <p class="etape-description">Des pistes pour accompagner un parent âgé tout en tenant compte de ses propres besoins.</p>
+                <a class="lire" href="/aider-un-parent-age/" aria-label="Lire l’article : Aider un parent âgé sans s’épuiser">
+                  <span>Lire l’article</span>
+                  <svg width="22" height="18" viewBox="0 0 22 18" fill="none" aria-hidden="true"><path d="M1 9h19m-7-7 7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+              <figure class="etape-image">
+                <img src="/img/aider-un-parent-age.jpg" alt="" width="600" height="400" loading="lazy">
+              </figure>
+            </article>
+          </li>
+
+          <li class="etape">
+            <article class="etape-contenu">
+              <div class="etape-texte">
+                <p class="etape-mot">Après un séjour à l’hôpital</p>
+                <h3><a href="/le-retour-a-la-maison-apres-l-hopital/">Le retour à la maison après l’hôpital</a></h3>
+                <p class="etape-description">Les questions pratiques à envisager pour préparer un retour à domicile après une hospitalisation.</p>
+                <a class="lire" href="/le-retour-a-la-maison-apres-l-hopital/" aria-label="Lire l’article : Le retour à la maison après l’hôpital">
+                  <span>Lire l’article</span>
+                  <svg width="22" height="18" viewBox="0 0 22 18" fill="none" aria-hidden="true"><path d="M1 9h19m-7-7 7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+              <figure class="etape-image">
+                <img src="/img/le-retour-a-la-maison-apres-l-hopital.jpg" alt="" width="600" height="400" loading="lazy">
+              </figure>
+            </article>
+          </li>
+
+          <li class="etape">
+            <article class="etape-contenu">
+              <div class="etape-texte">
+                <p class="etape-mot">En mouvement</p>
+                <h3><a href="/bouger-a-tout-age/">Bouger à tout âge</a></h3>
+                <p class="etape-description">Des idées pour trouver des occasions de bouger selon ses envies et sa situation.</p>
+                <a class="lire" href="/bouger-a-tout-age/" aria-label="Lire l’article : Bouger à tout âge">
+                  <span>Lire l’article</span>
+                  <svg width="22" height="18" viewBox="0 0 22 18" fill="none" aria-hidden="true"><path d="M1 9h19m-7-7 7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+              <figure class="etape-image">
+                <img src="/img/bouger-a-tout-age.jpg" alt="" width="600" height="400" loading="lazy">
+              </figure>
+            </article>
+          </li>
+
+          <li class="etape">
+            <article class="etape-contenu">
+              <div class="etape-texte">
+                <p class="etape-mot">Chez soi</p>
+                <h3><a href="/adapter-son-logement/">Adapter son logement</a></h3>
+                <p class="etape-description">Un aperçu des aménagements à envisager pour faire évoluer son logement avec ses besoins.</p>
+                <a class="lire" href="/adapter-son-logement/" aria-label="Lire l’article : Adapter son logement">
+                  <span>Lire l’article</span>
+                  <svg width="22" height="18" viewBox="0 0 22 18" fill="none" aria-hidden="true"><path d="M1 9h19m-7-7 7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+              <figure class="etape-image">
+                <img src="/img/adapter-son-logement.jpg" alt="" width="600" height="400" loading="lazy">
+              </figure>
+            </article>
+          </li>
+        </ol>
+
+        <div class="fin-parcours">
+          <svg width="50" height="50" viewBox="0 0 50 50" fill="none" aria-hidden="true">
+            <circle cx="25" cy="25" r="23" fill="#eff8e8"/>
+            <path d="M25 37V20m0 7c-8 0-12-5-12-12 7 0 12 4 12 12Zm0-5c0-7 5-12 12-12 0 7-4 12-12 12Z" stroke="#416d20" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Un pas après l’autre.</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="art-w art-prose apropos" aria-label="Présentation"><p>Vieillir chez soi, dans ses meubles, avec ses habitudes et son quartier : c'est le souhait de la grande majorité des personnes âgées. Ce souhait se heurte pourtant vite à des questions très concrètes. À qui s'adresser quand les courses deviennent difficiles ? Comment repérer qu'un parent mange moins ? Que faire pour éviter une chute dans l'escalier ? Comment organiser le retour après un séjour à l'hôpital ?</p>
+<p>Le Parcours de l'âge rassemble des repères pratiques sur ces sujets du quotidien, pour les personnes âgées comme pour leurs proches. Les exemples parlent souvent de la région Centre-Val de Loire, des villes moyennes aux villages du Berry ou de Sologne, mais les conseils valent partout en France. Il s'agit d'un site d'information indépendant, sans lien avec un organisme public, une caisse ou un établissement de santé : pour toute démarche, les interlocuteurs officiels restent la mairie, le département, la caisse de retraite et, pour la santé, le médecin traitant.</p>
+
+<h2>Rester autonome chez soi</h2>
+<p>Aide à domicile, portage de repas, téléassistance, allocation personnalisée d'autonomie : les solutions existent, mais elles sont éparpillées entre plusieurs guichets. La page <a href="/rester-autonome-a-domicile/">rester autonome à domicile</a> fait le point sur les aides possibles et sur la bonne porte à laquelle frapper, du CCAS au conseil départemental.</p>
+
+<h2>Bien manger après 70 ans</h2>
+<p>Avec l'âge, l'appétit diminue souvent alors que les besoins en protéines, eux, ne baissent pas. La page <a href="/bien-manger-apres-70-ans/">bien manger après 70 ans</a> explique comment garder des repas simples, nourrissants et agréables, et comment repérer une perte de poids qui doit alerter.</p>
+
+<h2>Prévenir les chutes</h2>
+<p>Un tapis qui glisse, un couloir mal éclairé, des pantoufles fatiguées : la plupart des chutes à domicile ont des causes ordinaires. La page <a href="/prevenir-les-chutes/">prévenir les chutes</a> passe en revue le logement, les chaussures, la vue, l'activité physique et les médicaments à revoir avec le médecin.</p>
+
+<h2>Aider un parent âgé</h2>
+<p>Devenir aidant arrive rarement d'un coup. On commence par quelques courses, puis les rendez-vous médicaux, puis les papiers. La page <a href="/aider-un-parent-age/">aider un parent âgé</a> aborde le rôle de l'aidant, le partage des tâches entre frères et sœurs, les droits comme le congé de proche aidant et l'importance de souffler.</p>
+
+<h2>Le retour à la maison après l'hôpital</h2>
+<p>Les premiers jours après une hospitalisation sont souvent les plus fragiles. La page <a href="/le-retour-a-la-maison-apres-l-hopital/">le retour à la maison après l'hôpital</a> aide à préparer la sortie, à mettre en place des aides temporaires et à organiser la première semaine.</p>
+
+<h2>Bouger à tout âge</h2>
+<p>Marcher, travailler son équilibre, pratiquer une gym douce : rester actif entretient la force et l'assurance dans les gestes de tous les jours. La page <a href="/bouger-a-tout-age/">bouger à tout âge</a> propose des idées simples et des pistes pour trouver un club près de chez soi.</p>
+
+<h2>Adapter son logement</h2>
+<p>Une douche de plain-pied, une rampe supplémentaire, un éclairage automatique : quelques aménagements suffisent parfois à rendre une maison bien plus sûre. La page <a href="/adapter-son-logement/">adapter son logement</a> présente les travaux les plus utiles et les aides financières qui peuvent y contribuer.</p>
+</section><footer class="pied">
+    <div class="conteneur pied-interieur">
+      <p class="pied-nom">Le Parcours de l’âge</p>
+      <p class="pied-texte">Guide indépendant d’information. Ne remplace pas l’avis d’un médecin ni d’un service social.</p>
+    </div>
+  </footer>
+</body>
+</html>

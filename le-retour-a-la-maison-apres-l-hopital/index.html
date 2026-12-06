@@ -1,0 +1,593 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Le retour à la maison après l&#x27;hôpital | Le Parcours de l&#x27;âge</title><meta name="description" content="Préparer la sortie, aides temporaires, premiers jours : organiser le retour à domicile après une hospitalisation."><link rel="canonical" href="https://www.paerpa-centre.fr/le-retour-a-la-maison-apres-l-hopital/"><meta property="og:title" content="Le retour à la maison après l&#x27;hôpital | Le Parcours de l&#x27;âge"><meta property="og:description" content="Préparer la sortie, aides temporaires, premiers jours : organiser le retour à domicile après une hospitalisation."><meta property="og:type" content="website"><meta property="og:url" content="https://www.paerpa-centre.fr/le-retour-a-la-maison-apres-l-hopital/"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f5f8b'/%3E%3Cpath d='M6 22c6-5 14-5 20 0' stroke='%237cb342' stroke-width='3' fill='none'/%3E%3Ccircle cx='23' cy='9' r='4' fill='%23ffc94a'/%3E%3C/svg%3E"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Literata:opsz,wght@7..72,600;7..72,700&display=swap" rel="stylesheet"><style>
+    :root {
+      color-scheme: light;
+      --bleu: #1f5f8b;
+      --bleu-fonce: #143f5d;
+      --texte: #173348;
+      --vert: #7cb342;
+      --vert-fonce: #416d20;
+      --jaune: #ffc94a;
+      --bleu-clair: #eaf5fa;
+      --vert-clair: #eff8e8;
+      --trait: #b7d1dc;
+      --blanc: #fff;
+      --largeur: 1160px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--blanc);
+      color: var(--texte);
+      font-family: "Atkinson Hyperlegible", Arial, sans-serif;
+      font-size: 20px;
+      line-height: 1.55;
+    }
+
+    a {
+      color: var(--bleu-fonce);
+      text-underline-offset: 0.18em;
+      text-decoration-thickness: 2px;
+    }
+
+    a:hover {
+      color: #0b567c;
+    }
+
+    a:focus-visible {
+      outline: 4px solid #185a8b;
+      outline-offset: 5px;
+      border-radius: 2px;
+    }
+
+    .acces-direct {
+      position: absolute;
+      z-index: 10;
+      top: 12px;
+      left: 12px;
+      padding: 10px 16px;
+      background: var(--blanc);
+      border: 2px solid var(--bleu-fonce);
+      transform: translateY(-160%);
+    }
+
+    .acces-direct:focus {
+      transform: translateY(0);
+    }
+
+    .conteneur {
+      width: min(var(--largeur), calc(100% - 48px));
+      margin-inline: auto;
+    }
+
+    .entete {
+      border-bottom: 1px solid var(--trait);
+    }
+
+    .entete-interieur {
+      min-height: 92px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding-block: 18px;
+    }
+
+    .identite {
+      display: inline-flex;
+      align-items: center;
+      gap: 13px;
+      color: var(--bleu-fonce);
+      text-decoration: none;
+    }
+
+    .identite svg {
+      width: 48px;
+      height: 48px;
+      flex: 0 0 auto;
+    }
+
+    .identite-texte {
+      font-family: "Literata", Georgia, serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .navigation a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 48px;
+      font-weight: 700;
+    }
+
+    .introduction {
+      position: relative;
+      overflow: hidden;
+      padding-block: clamp(56px, 8vw, 104px) 48px;
+    }
+
+    .introduction-interieur {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.8fr);
+      align-items: center;
+      gap: clamp(40px, 7vw, 100px);
+    }
+
+    .sur-titre {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 18px;
+      color: var(--vert-fonce);
+      font-size: 0.95rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .sur-titre::before {
+      width: 28px;
+      height: 5px;
+      background: var(--vert);
+      border-radius: 5px;
+      content: "";
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: "Literata", Georgia, serif;
+      color: var(--bleu-fonce);
+      line-height: 1.2;
+    }
+
+    h1 {
+      max-width: 760px;
+      margin: 0;
+      font-size: clamp(2.35rem, 4.7vw, 4rem);
+      letter-spacing: -0.035em;
+    }
+
+    .introduction p:not(.sur-titre) {
+      max-width: 670px;
+      margin: 24px 0 0;
+      font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+      line-height: 1.55;
+    }
+
+    .bouton {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      min-height: 56px;
+      margin-top: 30px;
+      padding: 12px 20px;
+      border: 2px solid var(--bleu-fonce);
+      border-radius: 6px;
+      background: var(--bleu-fonce);
+      color: var(--blanc);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .bouton:hover {
+      background: var(--bleu);
+      color: var(--blanc);
+    }
+
+    .illustration-intro {
+      width: 100%;
+      max-width: 420px;
+      justify-self: center;
+    }
+
+    .parcours {
+      padding-block: 35px 100px;
+    }
+
+    .parcours-entete {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(250px, 0.75fr);
+      align-items: end;
+      gap: 24px 48px;
+      padding-bottom: 32px;
+      border-bottom: 2px solid var(--bleu-fonce);
+    }
+
+    .parcours-entete h2 {
+      margin: 0;
+      font-size: clamp(2rem, 3.5vw, 3rem);
+      letter-spacing: -0.025em;
+    }
+
+    .parcours-entete p {
+      max-width: 430px;
+      margin: 0;
+    }
+
+    .etapes {
+      position: relative;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      counter-reset: etape;
+    }
+
+    .etapes::before {
+      position: absolute;
+      top: 0;
+      bottom: 60px;
+      left: 36px;
+      width: 3px;
+      background: repeating-linear-gradient(
+        to bottom,
+        var(--vert) 0 14px,
+        transparent 14px 23px
+      );
+      content: "";
+    }
+
+    .etape {
+      position: relative;
+      display: grid;
+      grid-template-columns: 76px minmax(0, 1fr);
+      gap: 28px;
+      padding-block: 42px;
+      border-bottom: 1px solid var(--trait);
+      counter-increment: etape;
+    }
+
+    .etape::before {
+      z-index: 1;
+      display: grid;
+      place-items: center;
+      width: 72px;
+      height: 72px;
+      border: 3px solid var(--blanc);
+      border-radius: 50%;
+      background: var(--bleu-fonce);
+      color: var(--blanc);
+      font-family: "Literata", Georgia, serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      content: counter(etape, decimal-leading-zero);
+    }
+
+    .etape-contenu {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(230px, 34%);
+      align-items: center;
+      gap: clamp(28px, 5vw, 68px);
+    }
+
+    .etape:nth-child(even) .etape-contenu {
+      grid-template-columns: minmax(230px, 34%) minmax(0, 1fr);
+    }
+
+    .etape:nth-child(even) .etape-image {
+      order: -1;
+    }
+
+    .etape-texte {
+      max-width: 610px;
+    }
+
+    .etape-mot {
+      margin: 0 0 9px;
+      color: var(--vert-fonce);
+      font-size: 0.9rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .etape h3 {
+      margin: 0;
+      font-size: clamp(1.55rem, 2.4vw, 2.1rem);
+      letter-spacing: -0.02em;
+    }
+
+    .etape h3 a {
+      color: inherit;
+      text-decoration-color: var(--vert);
+      text-decoration-thickness: 3px;
+    }
+
+    .etape h3 a:hover {
+      color: var(--bleu);
+      text-decoration-color: var(--bleu);
+    }
+
+    .etape-description {
+      margin: 14px 0 0;
+    }
+
+    .lire {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 44px;
+      margin-top: 15px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .lire span {
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 0.18em;
+    }
+
+    .lire svg {
+      transition: transform 160ms ease;
+    }
+
+    .lire:hover svg {
+      transform: translateX(4px);
+    }
+
+    .etape-image {
+      position: relative;
+      margin: 0;
+    }
+
+    .etape-image::before {
+      position: absolute;
+      z-index: -1;
+      inset: 12px -12px -12px 12px;
+      border-radius: 4px;
+      background: var(--vert-clair);
+      content: "";
+    }
+
+    .etape:nth-child(3n + 2) .etape-image::before {
+      background: #fff2c9;
+    }
+
+    .etape:nth-child(3n) .etape-image::before {
+      background: var(--bleu-clair);
+    }
+
+    .etape-image img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+      border-radius: 4px;
+      background: var(--bleu-clair);
+    }
+
+    .fin-parcours {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin: 35px 0 0 12px;
+      color: var(--vert-fonce);
+      font-weight: 700;
+    }
+
+    .fin-parcours svg {
+      flex: 0 0 auto;
+    }
+
+    .pied {
+      border-top: 1px solid var(--trait);
+      padding-block: 32px 38px;
+    }
+
+    .pied-interieur {
+      display: flex;
+      justify-content: space-between;
+      align-items: start;
+      gap: 24px 48px;
+    }
+
+    .pied-nom {
+      margin: 0;
+      color: var(--bleu-fonce);
+      font-family: "Literata", Georgia, serif;
+      font-weight: 700;
+    }
+
+    .pied-texte {
+      max-width: 600px;
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 720px) {
+      .conteneur {
+        width: min(100% - 36px, var(--largeur));
+      }
+
+      .entete-interieur {
+        min-height: 78px;
+        gap: 12px;
+      }
+
+      .identite svg {
+        width: 40px;
+        height: 40px;
+      }
+
+      .identite-texte {
+        font-size: 1rem;
+      }
+
+      .navigation {
+        font-size: 0.9rem;
+      }
+
+      .introduction {
+        padding-block: 50px 35px;
+      }
+
+      .introduction-interieur {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .illustration-intro {
+        max-width: 300px;
+      }
+
+      .parcours {
+        padding-block: 25px 70px;
+      }
+
+      .parcours-entete {
+        grid-template-columns: 1fr;
+        gap: 15px;
+      }
+
+      .etapes::before {
+        left: 25px;
+      }
+
+      .etape {
+        grid-template-columns: 52px minmax(0, 1fr);
+        gap: 16px;
+        padding-block: 34px 42px;
+      }
+
+      .etape::before {
+        width: 52px;
+        height: 52px;
+        font-size: 1rem;
+      }
+
+      .etape-contenu,
+      .etape:nth-child(even) .etape-contenu {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+      }
+
+      .etape:nth-child(even) .etape-image {
+        order: 0;
+      }
+
+      .etape-image {
+        width: calc(100% - 12px);
+      }
+
+      .fin-parcours {
+        margin-left: 1px;
+      }
+
+      .pied-interieur {
+        flex-direction: column;
+        gap: 12px;
+      }
+    }
+
+    @media (max-width: 360px) {
+      .entete-interieur {
+        flex-wrap: wrap;
+      }
+
+      .navigation a {
+        min-height: 36px;
+      }
+
+      h1 {
+        font-size: 2.1rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .lire svg {
+        transition: none;
+      }
+    }
+  </style><style>.art{padding:2.4rem 0 3rem}.art-w{width:min(100% - 2.5rem,720px);margin-inline:auto}.art-fil{font-size:.9rem;opacity:.8;margin:0 0 .8rem}.art-fil a{color:var(--bleu)}.art h1{font-family:"Literata",Georgia,serif;font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.1;margin:0 0 .8rem;color:var(--bleu-fonce);text-wrap:balance}.art-chapo{font-size:1.15rem;margin:0 0 1.6rem;color:var(--texte)}.art-img{width:min(100% - 2.5rem,1000px);margin:0 auto 2rem}.art-img img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:16px;display:block}.art-prose{font-size:20px;line-height:1.7;color:var(--texte)}.art-prose h2{font-family:"Literata",Georgia,serif;color:var(--bleu-fonce);font-size:1.55rem;line-height:1.2;margin:2.2rem 0 .7rem}.art-prose h3{font-family:"Literata",Georgia,serif;color:var(--bleu-fonce);font-size:1.2rem;margin:1.6rem 0 .5rem}.art-prose a{color:var(--bleu);text-underline-offset:3px}.art-prose li{margin-bottom:.4em}.art-prose li::marker{color:var(--bleu)}.art-prose table{border-collapse:collapse;width:100%;margin:1rem 0}.art-prose td,.art-prose th{border:1px solid var(--trait);padding:.4rem .6rem;text-align:left}.art-lire{margin-top:2.6rem;padding:1.4rem 1.6rem;background:var(--vert-clair);border-radius:14px}.art-lire h2{font-family:"Literata",Georgia,serif;color:var(--bleu-fonce);font-size:1.25rem;margin:0 0 .6rem}.art-lire ul{margin:0;padding-left:1.2em}.art-lire a{color:var(--bleu)}.apropos{padding:2.5rem 0}</style></head><body><header class="entete">
+    <div class="conteneur entete-interieur">
+      <a class="identite" href="/" aria-label="Le Parcours de l’âge, accueil">
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="22" fill="#eaf5fa"/>
+          <path d="M5 31c6-1 9-5 14-5s8 4 13 4c4 0 7-2 11-5" stroke="#1f5f8b" stroke-width="3" stroke-linecap="round"/>
+          <path d="M8 37c5-1 8-4 13-4s8 3 12 3c3 0 6-1 8-3" stroke="#7cb342" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="31" cy="15" r="5" fill="#ffc94a"/>
+          <path d="M12 23c2-5 5-8 9-10" stroke="#416d20" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+        <span class="identite-texte">Le Parcours de l’âge</span>
+      </a>
+      <nav class="navigation" aria-label="Navigation principale">
+        <a href="/#parcours">Les articles</a>
+      </nav>
+    </div>
+  </header><main class="art"><div class="art-w"><p class="art-fil"><a href="/">Le Parcours de l&#x27;âge</a> · Bien vieillir chez soi</p><h1>Le retour à la maison après l&#x27;hôpital</h1><p class="art-chapo">Préparer la sortie, aides temporaires, premiers jours : organiser le retour à domicile après une hospitalisation.</p></div><figure class="art-img"><img src="/img/le-retour-a-la-maison-apres-l-hopital.jpg" alt="Petite valise et canne devant la porte d&#x27;une maison de campagne" width="1200" height="800"></figure><div class="art-w art-prose"><p>Rentrer chez soi après un séjour à l'hôpital est un moment attendu avec impatience. C'est aussi une période délicate. Après quelques jours ou quelques semaines d'hospitalisation, une personne âgée revient souvent plus fatiguée, avec moins de force dans les jambes, un nouveau traitement à suivre et parfois des gestes du quotidien devenus difficiles. Les premiers jours à la maison sont ceux où le risque de chute, d'erreur de médicament ou de nouvelle hospitalisation est le plus élevé. Une sortie bien préparée change beaucoup de choses.</p>
+
+<h2>Préparer la sortie dès l'hospitalisation</h2>
+<p>La sortie se prépare idéalement plusieurs jours à l'avance, et non la veille au soir. Dès que possible, il est utile de demander à l'équipe du service la date prévue de retour et de rencontrer l'assistante sociale de l'hôpital. Son rôle est justement d'aider à organiser l'après : aides à domicile, matériel, démarches administratives.</p>
+<p>Quelques questions à poser avant de partir :</p>
+<ul>
+<li>Quels sont les nouveaux médicaments, et ceux qui ont été arrêtés ?</li>
+<li>Faut-il des soins infirmiers, de la kinésithérapie, des pansements ?</li>
+<li>Quels gestes sont déconseillés pendant les premières semaines ?</li>
+<li>Quels signes doivent conduire à rappeler le médecin ?</li>
+<li>Quand a lieu le prochain rendez-vous de suivi ?</li>
+</ul>
+<p>Il est important de repartir avec le compte rendu d'hospitalisation, les ordonnances et, si possible, une copie transmise au médecin traitant. Ce dernier reste le pivot du suivi une fois à la maison.</p>
+
+<h2>Vérifier que le logement est prêt</h2>
+<p>Un logement qui convenait avant l'hospitalisation peut ne plus convenir après, au moins pour un temps. Une personne qui revient avec un déambulateur ne passera peut-être plus entre le lit et l'armoire. Une autre ne pourra plus monter l'escalier jusqu'à sa chambre pendant quelques semaines.</p>
+<p>Avant le retour, il vaut la peine de passer dans le logement pour :</p>
+<ul>
+<li>dégager les passages et retirer les tapis ;</li>
+<li>installer si besoin le lit au rez-de-chaussée ;</li>
+<li>prévoir le matériel nécessaire : lit médicalisé, fauteuil garde-robe, rehausseur de toilettes, chaise de douche, souvent loués sur prescription ;</li>
+<li>remplir le réfrigérateur et les placards ;</li>
+<li>remettre le chauffage en route en hiver, ce qui compte dans les maisons anciennes de Touraine ou du Berry.</li>
+</ul>
+<p>Pour des aménagements plus durables, la page <a href="/adapter-son-logement/">adapter son logement</a> présente les travaux possibles et les aides associées.</p>
+
+<h2>Les aides temporaires</h2>
+<p>Plusieurs dispositifs existent pour accompagner les semaines qui suivent une hospitalisation :</p>
+<ul>
+<li><strong>Les aides au retour à domicile</strong> proposées par certaines caisses de retraite, qui peuvent financer temporairement des heures d'aide-ménagère, du portage de repas ou d'autres services. La demande se fait souvent avant la sortie, avec l'assistante sociale de l'hôpital.</li>
+<li><strong>Le programme d'accompagnement de l'Assurance maladie</strong> pour faciliter le retour à domicile après certaines hospitalisations, dont les modalités sont décrites sur <a href="https://www.ameli.fr/" rel="nofollow noopener" target="_blank">ameli.fr</a>.</li>
+<li><strong>L'hospitalisation à domicile</strong>, quand l'état de santé nécessite des soins importants mais compatibles avec le retour chez soi.</li>
+<li><strong>Les infirmiers et kinésithérapeutes libéraux</strong>, sur prescription, pour les soins et la rééducation.</li>
+<li><strong>Le portage de repas</strong> organisé par la commune ou le CCAS.</li>
+</ul>
+<p>Si la perte d'autonomie risque de durer, c'est aussi le moment de penser à une demande d'APA auprès du département. Les aides possibles sur le long terme sont détaillées dans la page <a href="/rester-autonome-a-domicile/">rester autonome à domicile</a>.</p>
+
+<h2>Organiser les premiers jours</h2>
+<p>Les premiers jours sont ceux où la présence d'un proche compte le plus. Idéalement, quelqu'un accompagne la sortie et reste au moins le premier soir. Ensuite, un planning simple aide chacun à savoir qui passe quand : la famille, les voisins, l'infirmier, l'aide à domicile.</p>
+<p>Côté médicaments, c'est souvent là que les erreurs se glissent. Les anciennes boîtes et les nouvelles se mélangent, les doses changent, les horaires aussi. Quelques précautions :</p>
+<ol>
+<li>passer à la pharmacie dès la sortie avec toutes les ordonnances ;</li>
+<li>mettre de côté les médicaments arrêtés, et les rapporter à la pharmacie ;</li>
+<li>utiliser un pilulier hebdomadaire, préparé par un proche, un infirmier ou le pharmacien ;</li>
+<li>noter les prises sur une feuille si la mémoire flanche.</li>
+</ol>
+
+<h2>Garder le moral</h2>
+<p>Une hospitalisation laisse souvent des traces qui ne se voient pas. Certaines personnes rentrent inquiètes, découragées de ne plus pouvoir faire ce qu'elles faisaient seules, ou gênées de devoir demander de l'aide. D'autres dorment mal, perdent leurs repères ou se sentent isolées. Les visites, les appels réguliers, la reprise progressive des petites habitudes (le journal, la radio, le marché du samedi quand ce sera possible) aident à retrouver confiance. Si la tristesse ou l'anxiété s'installent, il est utile d'en parler au médecin traitant.</p>
+
+<h2>Reprendre des forces petit à petit</h2>
+<p>Après une hospitalisation, l'appétit est souvent faible et les muscles ont fondu. Il faut pourtant manger suffisamment, et en particulier des protéines, pour retrouver de la force. Des repas simples, fractionnés, enrichis si besoin, sont préférables à de grands repas difficiles à terminer. Se peser chaque semaine permet de vérifier que le poids ne continue pas à baisser.</p>
+<p>Il est tout aussi important de se remettre à bouger, à son rythme : se lever, s'habiller, marcher dans le logement, puis jusqu'au jardin ou au bout de la rue. Rester au lit ou au fauteuil toute la journée affaiblit davantage. Le kinésithérapeute peut proposer des exercices adaptés.</p>
+
+<h2>Savoir quand s'inquiéter</h2>
+<p>Certains signes justifient d'appeler rapidement le médecin traitant : fièvre, essoufflement inhabituel, douleur qui augmente, confusion, refus de manger ou de boire, chute. En cas d'urgence, le 15 reste le bon réflexe. Mieux vaut appeler pour rien que laisser une situation se dégrader en silence.</p>
+<p>Le retour à la maison est une étape, pas une fin. Au bout de quelques semaines, il est utile de refaire le point : les aides mises en place sont-elles encore nécessaires ? Faut-il en ajouter, en retirer, en pérenniser ? Ce bilan, fait avec le médecin et la famille, permet d'ajuster l'organisation à la nouvelle réalité.</p>
+</div><aside class="art-w art-lire"><h2>À lire aussi</h2><ul><li><a href="/rester-autonome-a-domicile/">Rester autonome à domicile : les aides à connaître</a></li><li><a href="/bien-manger-apres-70-ans/">Bien manger après 70 ans</a></li></ul></aside></main><footer class="pied">
+    <div class="conteneur pied-interieur">
+      <p class="pied-nom">Le Parcours de l’âge</p>
+      <p class="pied-texte">Guide indépendant d’information. Ne remplace pas l’avis d’un médecin ni d’un service social.</p>
+    </div>
+  </footer></body></html>

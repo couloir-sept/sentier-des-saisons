@@ -1,0 +1,591 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Prévenir les chutes à la maison | Le Parcours de l&#x27;âge</title><meta name="description" content="Éclairage, tapis, chaussures, activité physique : les gestes simples pour limiter le risque de chute à domicile."><link rel="canonical" href="https://www.paerpa-centre.fr/prevenir-les-chutes/"><meta property="og:title" content="Prévenir les chutes à la maison | Le Parcours de l&#x27;âge"><meta property="og:description" content="Éclairage, tapis, chaussures, activité physique : les gestes simples pour limiter le risque de chute à domicile."><meta property="og:type" content="website"><meta property="og:url" content="https://www.paerpa-centre.fr/prevenir-les-chutes/"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f5f8b'/%3E%3Cpath d='M6 22c6-5 14-5 20 0' stroke='%237cb342' stroke-width='3' fill='none'/%3E%3Ccircle cx='23' cy='9' r='4' fill='%23ffc94a'/%3E%3C/svg%3E"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Literata:opsz,wght@7..72,600;7..72,700&display=swap" rel="stylesheet"><style>
+    :root {
+      color-scheme: light;
+      --bleu: #1f5f8b;
+      --bleu-fonce: #143f5d;
+      --texte: #173348;
+      --vert: #7cb342;
+      --vert-fonce: #416d20;
+      --jaune: #ffc94a;
+      --bleu-clair: #eaf5fa;
+      --vert-clair: #eff8e8;
+      --trait: #b7d1dc;
+      --blanc: #fff;
+      --largeur: 1160px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--blanc);
+      color: var(--texte);
+      font-family: "Atkinson Hyperlegible", Arial, sans-serif;
+      font-size: 20px;
+      line-height: 1.55;
+    }
+
+    a {
+      color: var(--bleu-fonce);
+      text-underline-offset: 0.18em;
+      text-decoration-thickness: 2px;
+    }
+
+    a:hover {
+      color: #0b567c;
+    }
+
+    a:focus-visible {
+      outline: 4px solid #185a8b;
+      outline-offset: 5px;
+      border-radius: 2px;
+    }
+
+    .acces-direct {
+      position: absolute;
+      z-index: 10;
+      top: 12px;
+      left: 12px;
+      padding: 10px 16px;
+      background: var(--blanc);
+      border: 2px solid var(--bleu-fonce);
+      transform: translateY(-160%);
+    }
+
+    .acces-direct:focus {
+      transform: translateY(0);
+    }
+
+    .conteneur {
+      width: min(var(--largeur), calc(100% - 48px));
+      margin-inline: auto;
+    }
+
+    .entete {
+      border-bottom: 1px solid var(--trait);
+    }
+
+    .entete-interieur {
+      min-height: 92px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding-block: 18px;
+    }
+
+    .identite {
+      display: inline-flex;
+      align-items: center;
+      gap: 13px;
+      color: var(--bleu-fonce);
+      text-decoration: none;
+    }
+
+    .identite svg {
+      width: 48px;
+      height: 48px;
+      flex: 0 0 auto;
+    }
+
+    .identite-texte {
+      font-family: "Literata", Georgia, serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .navigation a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 48px;
+      font-weight: 700;
+    }
+
+    .introduction {
+      position: relative;
+      overflow: hidden;
+      padding-block: clamp(56px, 8vw, 104px) 48px;
+    }
+
+    .introduction-interieur {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.8fr);
+      align-items: center;
+      gap: clamp(40px, 7vw, 100px);
+    }
+
+    .sur-titre {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 18px;
+      color: var(--vert-fonce);
+      font-size: 0.95rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .sur-titre::before {
+      width: 28px;
+      height: 5px;
+      background: var(--vert);
+      border-radius: 5px;
+      content: "";
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: "Literata", Georgia, serif;
+      color: var(--bleu-fonce);
+      line-height: 1.2;
+    }
+
+    h1 {
+      max-width: 760px;
+      margin: 0;
+      font-size: clamp(2.35rem, 4.7vw, 4rem);
+      letter-spacing: -0.035em;
+    }
+
+    .introduction p:not(.sur-titre) {
+      max-width: 670px;
+      margin: 24px 0 0;
+      font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+      line-height: 1.55;
+    }
+
+    .bouton {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      min-height: 56px;
+      margin-top: 30px;
+      padding: 12px 20px;
+      border: 2px solid var(--bleu-fonce);
+      border-radius: 6px;
+      background: var(--bleu-fonce);
+      color: var(--blanc);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .bouton:hover {
+      background: var(--bleu);
+      color: var(--blanc);
+    }
+
+    .illustration-intro {
+      width: 100%;
+      max-width: 420px;
+      justify-self: center;
+    }
+
+    .parcours {
+      padding-block: 35px 100px;
+    }
+
+    .parcours-entete {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(250px, 0.75fr);
+      align-items: end;
+      gap: 24px 48px;
+      padding-bottom: 32px;
+      border-bottom: 2px solid var(--bleu-fonce);
+    }
+
+    .parcours-entete h2 {
+      margin: 0;
+      font-size: clamp(2rem, 3.5vw, 3rem);
+      letter-spacing: -0.025em;
+    }
+
+    .parcours-entete p {
+      max-width: 430px;
+      margin: 0;
+    }
+
+    .etapes {
+      position: relative;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      counter-reset: etape;
+    }
+
+    .etapes::before {
+      position: absolute;
+      top: 0;
+      bottom: 60px;
+      left: 36px;
+      width: 3px;
+      background: repeating-linear-gradient(
+        to bottom,
+        var(--vert) 0 14px,
+        transparent 14px 23px
+      );
+      content: "";
+    }
+
+    .etape {
+      position: relative;
+      display: grid;
+      grid-template-columns: 76px minmax(0, 1fr);
+      gap: 28px;
+      padding-block: 42px;
+      border-bottom: 1px solid var(--trait);
+      counter-increment: etape;
+    }
+
+    .etape::before {
+      z-index: 1;
+      display: grid;
+      place-items: center;
+      width: 72px;
+      height: 72px;
+      border: 3px solid var(--blanc);
+      border-radius: 50%;
+      background: var(--bleu-fonce);
+      color: var(--blanc);
+      font-family: "Literata", Georgia, serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      content: counter(etape, decimal-leading-zero);
+    }
+
+    .etape-contenu {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(230px, 34%);
+      align-items: center;
+      gap: clamp(28px, 5vw, 68px);
+    }
+
+    .etape:nth-child(even) .etape-contenu {
+      grid-template-columns: minmax(230px, 34%) minmax(0, 1fr);
+    }
+
+    .etape:nth-child(even) .etape-image {
+      order: -1;
+    }
+
+    .etape-texte {
+      max-width: 610px;
+    }
+
+    .etape-mot {
+      margin: 0 0 9px;
+      color: var(--vert-fonce);
+      font-size: 0.9rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .etape h3 {
+      margin: 0;
+      font-size: clamp(1.55rem, 2.4vw, 2.1rem);
+      letter-spacing: -0.02em;
+    }
+
+    .etape h3 a {
+      color: inherit;
+      text-decoration-color: var(--vert);
+      text-decoration-thickness: 3px;
+    }
+
+    .etape h3 a:hover {
+      color: var(--bleu);
+      text-decoration-color: var(--bleu);
+    }
+
+    .etape-description {
+      margin: 14px 0 0;
+    }
+
+    .lire {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 44px;
+      margin-top: 15px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .lire span {
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 0.18em;
+    }
+
+    .lire svg {
+      transition: transform 160ms ease;
+    }
+
+    .lire:hover svg {
+      transform: translateX(4px);
+    }
+
+    .etape-image {
+      position: relative;
+      margin: 0;
+    }
+
+    .etape-image::before {
+      position: absolute;
+      z-index: -1;
+      inset: 12px -12px -12px 12px;
+      border-radius: 4px;
+      background: var(--vert-clair);
+      content: "";
+    }
+
+    .etape:nth-child(3n + 2) .etape-image::before {
+      background: #fff2c9;
+    }
+
+    .etape:nth-child(3n) .etape-image::before {
+      background: var(--bleu-clair);
+    }
+
+    .etape-image img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+      border-radius: 4px;
+      background: var(--bleu-clair);
+    }
+
+    .fin-parcours {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin: 35px 0 0 12px;
+      color: var(--vert-fonce);
+      font-weight: 700;
+    }
+
+    .fin-parcours svg {
+      flex: 0 0 auto;
+    }
+
+    .pied {
+      border-top: 1px solid var(--trait);
+      padding-block: 32px 38px;
+    }
+
+    .pied-interieur {
+      display: flex;
+      justify-content: space-between;
+      align-items: start;
+      gap: 24px 48px;
+    }
+
+    .pied-nom {
+      margin: 0;
+      color: var(--bleu-fonce);
+      font-family: "Literata", Georgia, serif;
+      font-weight: 700;
+    }
+
+    .pied-texte {
+      max-width: 600px;
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 720px) {
+      .conteneur {
+        width: min(100% - 36px, var(--largeur));
+      }
+
+      .entete-interieur {
+        min-height: 78px;
+        gap: 12px;
+      }
+
+      .identite svg {
+        width: 40px;
+        height: 40px;
+      }
+
+      .identite-texte {
+        font-size: 1rem;
+      }
+
+      .navigation {
+        font-size: 0.9rem;
+      }
+
+      .introduction {
+        padding-block: 50px 35px;
+      }
+
+      .introduction-interieur {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .illustration-intro {
+        max-width: 300px;
+      }
+
+      .parcours {
+        padding-block: 25px 70px;
+      }
+
+      .parcours-entete {
+        grid-template-columns: 1fr;
+        gap: 15px;
+      }
+
+      .etapes::before {
+        left: 25px;
+      }
+
+      .etape {
+        grid-template-columns: 52px minmax(0, 1fr);
+        gap: 16px;
+        padding-block: 34px 42px;
+      }
+
+      .etape::before {
+        width: 52px;
+        height: 52px;
+        font-size: 1rem;
+      }
+
+      .etape-contenu,
+      .etape:nth-child(even) .etape-contenu {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+      }
+
+      .etape:nth-child(even) .etape-image {
+        order: 0;
+      }
+
+      .etape-image {
+        width: calc(100% - 12px);
+      }
+
+      .fin-parcours {
+        margin-left: 1px;
+      }
+
+      .pied-interieur {
+        flex-direction: column;
+        gap: 12px;
+      }
+    }
+
+    @media (max-width: 360px) {
+      .entete-interieur {
+        flex-wrap: wrap;
+      }
+
+      .navigation a {
+        min-height: 36px;
+      }
+
+      h1 {
+        font-size: 2.1rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .lire svg {
+        transition: none;
+      }
+    }
+  </style><style>.art{padding:2.4rem 0 3rem}.art-w{width:min(100% - 2.5rem,720px);margin-inline:auto}.art-fil{font-size:.9rem;opacity:.8;margin:0 0 .8rem}.art-fil a{color:var(--bleu)}.art h1{font-family:"Literata",Georgia,serif;font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.1;margin:0 0 .8rem;color:var(--bleu-fonce);text-wrap:balance}.art-chapo{font-size:1.15rem;margin:0 0 1.6rem;color:var(--texte)}.art-img{width:min(100% - 2.5rem,1000px);margin:0 auto 2rem}.art-img img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:16px;display:block}.art-prose{font-size:20px;line-height:1.7;color:var(--texte)}.art-prose h2{font-family:"Literata",Georgia,serif;color:var(--bleu-fonce);font-size:1.55rem;line-height:1.2;margin:2.2rem 0 .7rem}.art-prose h3{font-family:"Literata",Georgia,serif;color:var(--bleu-fonce);font-size:1.2rem;margin:1.6rem 0 .5rem}.art-prose a{color:var(--bleu);text-underline-offset:3px}.art-prose li{margin-bottom:.4em}.art-prose li::marker{color:var(--bleu)}.art-prose table{border-collapse:collapse;width:100%;margin:1rem 0}.art-prose td,.art-prose th{border:1px solid var(--trait);padding:.4rem .6rem;text-align:left}.art-lire{margin-top:2.6rem;padding:1.4rem 1.6rem;background:var(--vert-clair);border-radius:14px}.art-lire h2{font-family:"Literata",Georgia,serif;color:var(--bleu-fonce);font-size:1.25rem;margin:0 0 .6rem}.art-lire ul{margin:0;padding-left:1.2em}.art-lire a{color:var(--bleu)}.apropos{padding:2.5rem 0}</style></head><body><header class="entete">
+    <div class="conteneur entete-interieur">
+      <a class="identite" href="/" aria-label="Le Parcours de l’âge, accueil">
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="22" fill="#eaf5fa"/>
+          <path d="M5 31c6-1 9-5 14-5s8 4 13 4c4 0 7-2 11-5" stroke="#1f5f8b" stroke-width="3" stroke-linecap="round"/>
+          <path d="M8 37c5-1 8-4 13-4s8 3 12 3c3 0 6-1 8-3" stroke="#7cb342" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="31" cy="15" r="5" fill="#ffc94a"/>
+          <path d="M12 23c2-5 5-8 9-10" stroke="#416d20" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+        <span class="identite-texte">Le Parcours de l’âge</span>
+      </a>
+      <nav class="navigation" aria-label="Navigation principale">
+        <a href="/#parcours">Les articles</a>
+      </nav>
+    </div>
+  </header><main class="art"><div class="art-w"><p class="art-fil"><a href="/">Le Parcours de l&#x27;âge</a> · Bien vieillir chez soi</p><h1>Prévenir les chutes à la maison</h1><p class="art-chapo">Éclairage, tapis, chaussures, activité physique : les gestes simples pour limiter le risque de chute à domicile.</p></div><figure class="art-img"><img src="/img/prevenir-les-chutes.jpg" alt="Couloir bien éclairé avec rampe et chaussons antidérapants" width="1200" height="800"></figure><div class="art-w art-prose"><p>Une chute peut sembler banale. Pourtant, après 65 ans, elle est l'une des premières causes d'accident de la vie courante, et ses conséquences dépassent souvent la simple bosse ou le bleu : fracture du poignet ou du col du fémur, hospitalisation, et surtout peur de retomber. Cette peur pousse à moins bouger, ce qui affaiblit les muscles, ce qui augmente le risque de chute. Un cercle vicieux qu'il vaut mieux casser tôt. La plupart des chutes surviennent à domicile, et beaucoup ont des causes très ordinaires, sur lesquelles il est possible d'agir.</p>
+
+<h2>Faire le tour du logement</h2>
+<p>Le premier réflexe est de parcourir son logement pièce par pièce, avec un œil neuf, ou mieux, avec celui d'un proche. Les pièges les plus fréquents sont connus :</p>
+<ul>
+<li>les tapis et descentes de lit qui glissent ou dont les bords se relèvent ;</li>
+<li>les fils électriques et les rallonges qui traversent le passage ;</li>
+<li>les objets posés au sol, les piles de journaux, les cartons ;</li>
+<li>les meubles trop bas ou instables sur lesquels on prend appui ;</li>
+<li>les objets du quotidien rangés trop haut, qui obligent à monter sur une chaise ou un escabeau.</li>
+</ul>
+<p>Retirer les tapis ou les fixer avec un antidérapant, dégager les passages, ranger les objets courants entre la hauteur des hanches et celle des épaules : ces gestes simples ne coûtent presque rien et changent beaucoup de choses.</p>
+<p>La salle de bain mérite une attention particulière. Le sol mouillé, l'enjambement de la baignoire et le passage assis-debout aux toilettes sont des moments à risque. Un tapis antidérapant dans la douche, une barre d'appui solidement fixée et un siège de douche réduisent nettement le danger. Pour aller plus loin, la page <a href="/adapter-son-logement/">adapter son logement</a> présente les aménagements plus importants et les aides qui existent.</p>
+
+<h2>Bien éclairer, surtout la nuit</h2>
+<p>Beaucoup de chutes ont lieu la nuit, sur le trajet entre la chambre et les toilettes. On se lève à moitié endormi, parfois un peu étourdi, dans le noir pour ne pas réveiller son conjoint. Quelques solutions :</p>
+<ul>
+<li>une lampe de chevet facile à allumer sans chercher l'interrupteur ;</li>
+<li>des veilleuses ou des lumières à détecteur de mouvement dans le couloir et les toilettes ;</li>
+<li>des interrupteurs lumineux à l'entrée de chaque pièce ;</li>
+<li>un éclairage franc dans l'escalier, avec un interrupteur en haut et en bas.</li>
+</ul>
+<p>Prendre le temps de s'asseoir quelques secondes au bord du lit avant de se lever permet aussi d'éviter les vertiges liés au changement de position.</p>
+
+<h2>Choisir de bonnes chaussures</h2>
+<p>Les pantoufles ouvertes à l'arrière, les mules, les chaussons usés ou les chaussettes sur un carrelage sont de vrais pièges. Une bonne chaussure d'intérieur tient bien le talon, se ferme avec un velcro ou un élastique, possède une semelle fine et antidérapante, et un talon bas et large. C'est valable dehors aussi : les chaussures trop lourdes, trop souples ou à semelle lisse sont à éviter, surtout sur les trottoirs mouillés ou les feuilles d'automne.</p>
+<p>Les pieds eux-mêmes comptent. Des ongles trop longs, des cors ou des douleurs modifient la façon de marcher. Un passage chez le pédicure-podologue peut être très utile.</p>
+
+<h2>Rester actif pour garder l'équilibre</h2>
+<p>La meilleure protection contre les chutes reste l'activité physique. Marcher régulièrement, travailler l'équilibre et renforcer les jambes entretiennent les réflexes qui permettent de se rattraper quand on trébuche. Il n'est jamais trop tard pour commencer : des progrès nets sont observés même chez des personnes de plus de 80 ans.</p>
+<p>Quelques exercices simples peuvent se faire chez soi, en se tenant au dossier d'une chaise solide :</p>
+<ol>
+<li>se lever et se rasseoir dix fois, sans s'aider des mains si possible ;</li>
+<li>se tenir sur un pied quelques secondes, puis sur l'autre ;</li>
+<li>marcher en posant le talon juste devant la pointe de l'autre pied, comme sur une ligne ;</li>
+<li>se mettre sur la pointe des pieds, puis redescendre doucement.</li>
+</ol>
+<p>Des ateliers « équilibre » collectifs existent dans de nombreuses communes, souvent animés par des professionnels de l'activité physique adaptée. La page <a href="/bouger-a-tout-age/">bouger à tout âge</a> donne des pistes pour les trouver.</p>
+
+<h2>Faire contrôler sa vue</h2>
+<p>Bien voir, c'est repérer la marche, le bord du trottoir, l'objet au sol. Avec l'âge, la vue baisse progressivement, et des troubles comme la cataracte ou la DMLA peuvent s'installer sans bruit. Un contrôle chez l'ophtalmologiste tous les un à deux ans est recommandé, et plus souvent en cas de gêne.</p>
+<p>Les lunettes progressives demandent un peu de prudence dans les escaliers, car la partie basse du verre est faite pour la lecture de près. Certaines personnes préfèrent garder une paire de lunettes de vision de loin pour sortir. Là encore, l'opticien et l'ophtalmologiste sont de bon conseil.</p>
+
+<h2>Revoir ses médicaments avec le médecin</h2>
+<p>Plus on prend de médicaments, plus le risque de chute augmente. Certains favorisent la somnolence, les vertiges ou les baisses de tension en se levant : somnifères, anxiolytiques, certains antidépresseurs, médicaments de la tension, diurétiques… Cela ne veut pas dire qu'il faut les arrêter, surtout pas de sa propre initiative. Mais il est utile de faire régulièrement le point avec le médecin traitant ou le pharmacien.</p>
+<p>Pour préparer ce rendez-vous, il suffit de rassembler toutes les boîtes, y compris celles prises sans ordonnance, et de signaler tout étourdissement, toute somnolence dans la journée ou toute chute, même sans gravité. Le médecin pourra ajuster les doses, les horaires ou proposer d'autres options.</p>
+
+<h2>Savoir quoi faire en cas de chute</h2>
+<p>Malgré toutes les précautions, une chute peut arriver. Mieux vaut s'y être préparé :</p>
+<ul>
+<li>apprendre à se relever du sol, en se tournant sur le côté, puis à quatre pattes, avant de prendre appui sur un meuble stable ;</li>
+<li>si ce n'est pas possible, se couvrir, se protéger du froid et appeler à l'aide ;</li>
+<li>garder un téléphone à portée de main, ou porter un bouton de téléassistance relié à une centrale d'écoute.</li>
+</ul>
+<p>Après une chute, même sans blessure visible, il est important d'en parler au médecin. Une chute est souvent un signal qui mérite qu'on en cherche la cause. Le site <a href="https://www.pour-les-personnes-agees.gouv.fr/" rel="nofollow noopener" target="_blank">pour-les-personnes-agees.gouv.fr</a> propose aussi des repères utiles pour bien vivre chez soi en sécurité.</p>
+</div><aside class="art-w art-lire"><h2>À lire aussi</h2><ul><li><a href="/rester-autonome-a-domicile/">Rester autonome à domicile : les aides à connaître</a></li><li><a href="/bien-manger-apres-70-ans/">Bien manger après 70 ans</a></li></ul></aside></main><footer class="pied">
+    <div class="conteneur pied-interieur">
+      <p class="pied-nom">Le Parcours de l’âge</p>
+      <p class="pied-texte">Guide indépendant d’information. Ne remplace pas l’avis d’un médecin ni d’un service social.</p>
+    </div>
+  </footer></body></html>
